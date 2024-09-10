@@ -7,7 +7,7 @@ A KXMap is a custom resource built for Keyxplorer that contains all the inputs t
 For convenience, a KXMap resource should be called "kxm_[name].tres", being [name] the name of your KXMap. This is to make your project more organized, but its up to you or your team to use this style or any other.
 
 ## KXInput
-A KXInput is a custom resource built for Keyxplorer that represents an InputMap and up to 4 inputs linked to said input map, which must be either Keys from the Keyboard, MouseButtons , JoypadButtons or JoypadMotions. When remapping an input, you are updating the KXInput and saving it to the KXMap. KXInputs must not be created as resources as they are only used by the plugin and they can lead to some weird remapping behaviours. In addition to the four input slots, each KXInput contains the internal name (input_name) that will be linked to Godot's native input maps, and its external name (show_name), which will be used for UI.
+A KXInput is a custom resource built for Keyxplorer that represents an InputMap and up to 4 inputs linked to said input map, which must be either **Keys from the Keyboard**, **MouseButtons** , **JoypadButtons** or **JoypadMotions**. When remapping an input, you are updating the KXInput and saving it to the KXMap. KXInputs must not be created as resources as they are only used by the plugin and they can lead to some weird remapping behaviours. In addition to the four input slots, each KXInput contains the internal name (input_name) that will be linked to Godot's native input maps, and its external name (show_name), which will be used for UI.
 
 Since KXInputs are imported as regular Godot inputs, the procedure to detect them is the same:
 ```gdscript
