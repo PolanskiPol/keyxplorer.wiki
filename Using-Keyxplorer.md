@@ -59,7 +59,7 @@ A KXMap has to be filled with KXInput resources inside its "keyxplorer_inputs" p
 1. Open your KXMap resource
 2. Unfold your "keyxplorer_inputs" property
 3. Add a new element
-4. Click on "<empty>" -> New KXInput...
+4. Click on "empty" -> New KXInput...
 5. Click on "KXInput"
 6. Configure your KXInput as you would configure a regular Godot input
 7. Save your KXInput resource
