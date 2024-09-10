@@ -4,7 +4,7 @@ Keyxplorer has been developed with ease-of-use in mind, so most of the stuff nee
 ## KXMap
 A KXMap is a custom resource built for Keyxplorer that contains all the inputs that can be remapped as KXInputs inside an array named "keyxplorer_inputs". You must create your own KXMap for your project, and this KXMap is meant to replace Godot's default "Input Map" inside "Project Settings", meaning that any Input that you want to add must be added inside your KXMap resource.
 
-For convenience, a KXMap resource should be called "kxm_*.tres", being "*" the name of your KXMap. This is to make your project more organized, but its up to you or your team to use this style or any other.
+For convenience, a KXMap resource should be called "kxm_[name].tres", being [name] the name of your KXMap. This is to make your project more organized, but its up to you or your team to use this style or any other.
 
 ## KXInput
 A KXInput is a custom resource built for Keyxplorer that represents an InputMap and up to 4 inputs linked to said input map, which must be either Keys from the Keyboard, MouseButtons , JoypadButtons or JoypadMotions. When remapping an input, you are updating the KXInput and saving it to the KXMap. KXInputs must not be created as resources as they are only used by the plugin and they can lead to some weird remapping behaviours. In addition to the four input slots, each KXInput contains the internal name (input_name) that will be linked to Godot's native input maps, and its external name (show_name), which will be used for UI.
@@ -21,7 +21,7 @@ func _process(delta : float) -> void:
         print("KXInput")
 ```
 
-For convenience, a KXInput input_name should be called "kxi_*", being "*" the name of your input. The show_name can be either a name directly, or a key in your translation file. Keep in mind that this is a simple recommendation and that it's up to you and your team to choose a naming convention.
+For convenience, a KXInput input_name should be called "kxi_[name]", being [name] the name of your input. The show_name can be either a name directly, or a key in your translation file. Keep in mind that this is a simple recommendation and that it's up to you and your team to choose a naming convention.
 
 ## KXTextures
 KXTextures is a custom resource built for Keyxplorer that contains custom icons for all available inputs that are not a Keyboard Key. When remapping an input that's either a MouseButton or a JoypadButton, the configured icon will be shown. It is advised to create and configure your own KXTextures resource as the default configuration is meant to be a placeholder. You can set up your KXTextures resource inside an instance of the custom UI class "KXInputList".
