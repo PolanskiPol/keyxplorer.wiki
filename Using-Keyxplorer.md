@@ -49,7 +49,7 @@ Keyxplorer must be set up to work properly. To do so, you must call the followin
 func _ready() -> void:
     # First argument is the path to the KXMap that will be used to save and load the input maps.
     # Second argument is to auto-reload to the new input map after each input map change. When left to false, Keyxplorer.save() and Keyxplorer.reload() must be called after remapping an input for it to actually take place.
-    Keyxplorer.setup("path/to/kxmap/resource/", false)
+    Keyxplorer.setup("path/to/kxmap/resource/", true)
     ...
 ```
 
